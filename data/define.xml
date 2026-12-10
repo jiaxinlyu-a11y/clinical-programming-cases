@@ -1,0 +1,1387 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="define2-1-0.xsl"?>
+<ODM
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     xmlns="http://www.cdisc.org/ns/odm/v1.3"
+     xmlns:def="http://www.cdisc.org/ns/def/v2.1"
+     xmlns:arm="http://www.cdisc.org/ns/arm/v1.0"
+     ODMVersion="1.3.2"
+     FileType="Snapshot"
+     FileOID="CDISCPILOT01.ADaMIG.1.1"
+     CreationDateTime="2026-12-09T12:29:43+08:00"
+     SourceSystem="Pinnacle 21 Community"
+     SourceSystemVersion="4.2.0"
+     def:Context="Submission">
+   <Study OID="CDISCPILOT01.ADaMIG.1.1">
+      <GlobalVariables>
+         <StudyName>CDISCPILOT01</StudyName>
+         <StudyDescription>CDISC pilot study (Alzheimer's disease, xanomeline) - ADaM case study: ADSL, ADAE, ADQSADAS</StudyDescription>
+         <ProtocolName>CDISCPILOT01</ProtocolName>
+      </GlobalVariables>
+      <MetaDataVersion OID="MDV.CDISCPILOT01.ADaMIG.1.1" Name="Study CDISCPILOT01 Data Definitions"
+                       def:DefineVersion="2.1.0">
+         <def:Standards>
+            <def:Standard OID="STD.ADaMIG 1.1" Name="ADaMIG" Type="IG" Version="1.1" Status="FINAL"/>
+         </def:Standards>
+         <def:SupplementalDoc>
+            <def:DocumentRef leafID="LF.SPEC"/>
+            <def:DocumentRef leafID="LF.SAP"/>
+         </def:SupplementalDoc>
+         <ItemGroupDef OID="IG.ADSL" Name="ADSL" Repeating="No" IsReferenceData="No"
+                       SASDatasetName="ADSL"
+                       Purpose="Analysis"
+                       def:Structure="One record per subject"
+                       def:ArchiveLocationID="LF.ADSL"
+                       def:StandardOID="STD.ADaMIG 1.1">
+            <Description>
+               <TranslatedText>Subject-Level Analysis Dataset</TranslatedText>
+            </Description>
+            <ItemRef ItemOID="IT.ADSL.STUDYID" Mandatory="Yes" OrderNumber="1" KeySequence="1"/>
+            <ItemRef ItemOID="IT.ADSL.USUBJID" Mandatory="Yes" OrderNumber="2" KeySequence="2"/>
+            <ItemRef ItemOID="IT.ADSL.SUBJID" Mandatory="Yes" OrderNumber="3"/>
+            <ItemRef ItemOID="IT.ADSL.SITEID" Mandatory="Yes" OrderNumber="4"/>
+            <ItemRef ItemOID="IT.ADSL.AGE" Mandatory="Yes" OrderNumber="5"/>
+            <ItemRef ItemOID="IT.ADSL.AGEU" Mandatory="Yes" OrderNumber="6"/>
+            <ItemRef ItemOID="IT.ADSL.AGEGR1" Mandatory="No" OrderNumber="7"
+                     MethodOID="MT.MT.ADSL.AGEGR1"/>
+            <ItemRef ItemOID="IT.ADSL.AGEGR1N" Mandatory="No" OrderNumber="8"
+                     MethodOID="MT.MT.ADSL.AGEGR1"/>
+            <ItemRef ItemOID="IT.ADSL.SEX" Mandatory="Yes" OrderNumber="9"/>
+            <ItemRef ItemOID="IT.ADSL.RACE" Mandatory="Yes" OrderNumber="10"/>
+            <ItemRef ItemOID="IT.ADSL.ETHNIC" Mandatory="No" OrderNumber="11"/>
+            <ItemRef ItemOID="IT.ADSL.ARM" Mandatory="Yes" OrderNumber="12"/>
+            <ItemRef ItemOID="IT.ADSL.ACTARM" Mandatory="No" OrderNumber="13"/>
+            <ItemRef ItemOID="IT.ADSL.TRT01P" Mandatory="Yes" OrderNumber="14"/>
+            <ItemRef ItemOID="IT.ADSL.TRT01PN" Mandatory="No" OrderNumber="15"
+                     MethodOID="MT.MT.ADSL.TRT01PN"/>
+            <ItemRef ItemOID="IT.ADSL.TRT01A" Mandatory="No" OrderNumber="16"/>
+            <ItemRef ItemOID="IT.ADSL.TRT01AN" Mandatory="No" OrderNumber="17"
+                     MethodOID="MT.MT.ADSL.TRT01AN"/>
+            <ItemRef ItemOID="IT.ADSL.TRTSDT" Mandatory="No" OrderNumber="18"
+                     MethodOID="MT.MT.ADSL.TRTSDT"/>
+            <ItemRef ItemOID="IT.ADSL.TRTEDT" Mandatory="No" OrderNumber="19"
+                     MethodOID="MT.MT.ADSL.TRTEDT"/>
+            <ItemRef ItemOID="IT.ADSL.TRTDURD" Mandatory="No" OrderNumber="20"
+                     MethodOID="MT.MT.ADSL.TRTDURD"/>
+            <ItemRef ItemOID="IT.ADSL.ITTFL" Mandatory="No" OrderNumber="21"
+                     MethodOID="MT.MT.ADSL.ITTFL"/>
+            <ItemRef ItemOID="IT.ADSL.SAFFL" Mandatory="No" OrderNumber="22"
+                     MethodOID="MT.MT.ADSL.SAFFL"/>
+            <ItemRef ItemOID="IT.ADSL.EOSSTT" Mandatory="No" OrderNumber="23"
+                     MethodOID="MT.MT.ADSL.EOSSTT"/>
+            <ItemRef ItemOID="IT.ADSL.DCSREAS" Mandatory="No" OrderNumber="24"
+                     MethodOID="MT.MT.ADSL.DCSREAS"/>
+            <def:Class Name="SUBJECT LEVEL ANALYSIS DATASET"/>
+            <def:leaf ID="LF.ADSL" xlink:href="adsl.xpt">
+               <def:title>adsl.xpt</def:title>
+            </def:leaf>
+         </ItemGroupDef>
+         <ItemGroupDef OID="IG.ADQSADAS" Name="ADQSADAS" Repeating="Yes" IsReferenceData="No"
+                       SASDatasetName="ADQSADAS"
+                       Purpose="Analysis"
+                       def:Structure="One record per subject per parameter per analysis visit"
+                       def:ArchiveLocationID="LF.ADQSADAS"
+                       def:StandardOID="STD.ADaMIG 1.1"
+                       def:CommentOID="COM.COM.ADQSADAS">
+            <Description>
+               <TranslatedText>ADAS-Cog Analysis Dataset</TranslatedText>
+            </Description>
+            <ItemRef ItemOID="IT.ADQSADAS.STUDYID" Mandatory="Yes" OrderNumber="1" KeySequence="1"/>
+            <ItemRef ItemOID="IT.ADQSADAS.USUBJID" Mandatory="Yes" OrderNumber="2" KeySequence="2"/>
+            <ItemRef ItemOID="IT.ADQSADAS.TRTP" Mandatory="No" OrderNumber="3"/>
+            <ItemRef ItemOID="IT.ADQSADAS.TRTPN" Mandatory="No" OrderNumber="4"/>
+            <ItemRef ItemOID="IT.ADQSADAS.ITTFL" Mandatory="No" OrderNumber="5"/>
+            <ItemRef ItemOID="IT.ADQSADAS.EFFFL" Mandatory="No" OrderNumber="6"
+                     MethodOID="MT.MT.ADQSADAS.EFFFL"/>
+            <ItemRef ItemOID="IT.ADQSADAS.PARAMCD" Mandatory="Yes" OrderNumber="7" KeySequence="3"/>
+            <ItemRef ItemOID="IT.ADQSADAS.PARAM" Mandatory="Yes" OrderNumber="8"/>
+            <ItemRef ItemOID="IT.ADQSADAS.AVISIT" Mandatory="No" OrderNumber="9"
+                     MethodOID="MT.MT.ADQSADAS.AVISIT"/>
+            <ItemRef ItemOID="IT.ADQSADAS.AVISITN" Mandatory="No" OrderNumber="10" KeySequence="4"
+                     MethodOID="MT.MT.ADQSADAS.AVISIT"/>
+            <ItemRef ItemOID="IT.ADQSADAS.ADT" Mandatory="No" OrderNumber="11"
+                     MethodOID="MT.MT.ADQSADAS.ADT"/>
+            <ItemRef ItemOID="IT.ADQSADAS.ADY" Mandatory="No" OrderNumber="12"
+                     MethodOID="MT.MT.ADQSADAS.ADY"/>
+            <ItemRef ItemOID="IT.ADQSADAS.AVAL" Mandatory="No" OrderNumber="13"
+                     MethodOID="MT.MT.ADQSADAS.AVAL"/>
+            <ItemRef ItemOID="IT.ADQSADAS.BASE" Mandatory="No" OrderNumber="14"
+                     MethodOID="MT.MT.ADQSADAS.BASE"/>
+            <ItemRef ItemOID="IT.ADQSADAS.CHG" Mandatory="No" OrderNumber="15"
+                     MethodOID="MT.MT.ADQSADAS.CHG"/>
+            <ItemRef ItemOID="IT.ADQSADAS.ABLFL" Mandatory="No" OrderNumber="16"
+                     MethodOID="MT.MT.ADQSADAS.ABLFL"/>
+            <ItemRef ItemOID="IT.ADQSADAS.ANL01FL" Mandatory="No" OrderNumber="17"
+                     MethodOID="MT.MT.ADQSADAS.ANL01FL"/>
+            <ItemRef ItemOID="IT.ADQSADAS.DTYPE" Mandatory="No" OrderNumber="18"
+                     MethodOID="MT.MT.ADQSADAS.DTYPE"/>
+            <ItemRef ItemOID="IT.ADQSADAS.AWTARGET" Mandatory="No" OrderNumber="19"
+                     MethodOID="MT.MT.ADQSADAS.AVISIT"/>
+            <def:Class Name="BASIC DATA STRUCTURE"/>
+            <def:leaf ID="LF.ADQSADAS" xlink:href="adqsadas.xpt">
+               <def:title>adqsadas.xpt</def:title>
+            </def:leaf>
+         </ItemGroupDef>
+         <ItemGroupDef OID="IG.ADAE" Name="ADAE" Repeating="Yes" IsReferenceData="No"
+                       SASDatasetName="ADAE"
+                       Purpose="Analysis"
+                       def:Structure="One record per subject per adverse event"
+                       def:ArchiveLocationID="LF.ADAE"
+                       def:StandardOID="STD.ADaMIG 1.1"
+                       def:CommentOID="COM.COM.ADAE">
+            <Description>
+               <TranslatedText>Adverse Events Analysis Dataset</TranslatedText>
+            </Description>
+            <ItemRef ItemOID="IT.ADAE.STUDYID" Mandatory="Yes" OrderNumber="1" KeySequence="1"/>
+            <ItemRef ItemOID="IT.ADAE.DOMAIN" Mandatory="No" OrderNumber="2"/>
+            <ItemRef ItemOID="IT.ADAE.USUBJID" Mandatory="Yes" OrderNumber="3" KeySequence="2"/>
+            <ItemRef ItemOID="IT.ADAE.AESEQ" Mandatory="Yes" OrderNumber="4" KeySequence="3"/>
+            <ItemRef ItemOID="IT.ADAE.AESPID" Mandatory="No" OrderNumber="5"/>
+            <ItemRef ItemOID="IT.ADAE.AETERM" Mandatory="Yes" OrderNumber="6"/>
+            <ItemRef ItemOID="IT.ADAE.AELLT" Mandatory="Yes" OrderNumber="7"/>
+            <ItemRef ItemOID="IT.ADAE.AELLTCD" Mandatory="Yes" OrderNumber="8"/>
+            <ItemRef ItemOID="IT.ADAE.AEDECOD" Mandatory="Yes" OrderNumber="9"/>
+            <ItemRef ItemOID="IT.ADAE.AEPTCD" Mandatory="Yes" OrderNumber="10"/>
+            <ItemRef ItemOID="IT.ADAE.AEHLT" Mandatory="Yes" OrderNumber="11"/>
+            <ItemRef ItemOID="IT.ADAE.AEHLTCD" Mandatory="Yes" OrderNumber="12"/>
+            <ItemRef ItemOID="IT.ADAE.AEHLGT" Mandatory="Yes" OrderNumber="13"/>
+            <ItemRef ItemOID="IT.ADAE.AEHLGTCD" Mandatory="Yes" OrderNumber="14"/>
+            <ItemRef ItemOID="IT.ADAE.AEBODSYS" Mandatory="Yes" OrderNumber="15"/>
+            <ItemRef ItemOID="IT.ADAE.AEBDSYCD" Mandatory="Yes" OrderNumber="16"/>
+            <ItemRef ItemOID="IT.ADAE.AESOC" Mandatory="Yes" OrderNumber="17"/>
+            <ItemRef ItemOID="IT.ADAE.AESOCCD" Mandatory="Yes" OrderNumber="18"/>
+            <ItemRef ItemOID="IT.ADAE.AESEV" Mandatory="No" OrderNumber="19"/>
+            <ItemRef ItemOID="IT.ADAE.AESER" Mandatory="Yes" OrderNumber="20"/>
+            <ItemRef ItemOID="IT.ADAE.AEACN" Mandatory="No" OrderNumber="21"/>
+            <ItemRef ItemOID="IT.ADAE.AEREL" Mandatory="Yes" OrderNumber="22"/>
+            <ItemRef ItemOID="IT.ADAE.AEOUT" Mandatory="No" OrderNumber="23"/>
+            <ItemRef ItemOID="IT.ADAE.AESCAN" Mandatory="No" OrderNumber="24"/>
+            <ItemRef ItemOID="IT.ADAE.AESCONG" Mandatory="No" OrderNumber="25"/>
+            <ItemRef ItemOID="IT.ADAE.AESDISAB" Mandatory="No" OrderNumber="26"/>
+            <ItemRef ItemOID="IT.ADAE.AESDTH" Mandatory="No" OrderNumber="27"/>
+            <ItemRef ItemOID="IT.ADAE.AESHOSP" Mandatory="No" OrderNumber="28"/>
+            <ItemRef ItemOID="IT.ADAE.AESLIFE" Mandatory="No" OrderNumber="29"/>
+            <ItemRef ItemOID="IT.ADAE.AESOD" Mandatory="No" OrderNumber="30"/>
+            <ItemRef ItemOID="IT.ADAE.AEDTC" Mandatory="No" OrderNumber="31"/>
+            <ItemRef ItemOID="IT.ADAE.AESTDTC" Mandatory="Yes" OrderNumber="32"/>
+            <ItemRef ItemOID="IT.ADAE.AEENDTC" Mandatory="Yes" OrderNumber="33"/>
+            <ItemRef ItemOID="IT.ADAE.AESTDY" Mandatory="No" OrderNumber="34"/>
+            <ItemRef ItemOID="IT.ADAE.AEENDY" Mandatory="No" OrderNumber="35"/>
+            <ItemRef ItemOID="IT.ADAE.TRTA" Mandatory="No" OrderNumber="36"/>
+            <ItemRef ItemOID="IT.ADAE.TRTAN" Mandatory="No" OrderNumber="37"/>
+            <ItemRef ItemOID="IT.ADAE.TRTSDT" Mandatory="No" OrderNumber="38"/>
+            <ItemRef ItemOID="IT.ADAE.TRTEDT" Mandatory="No" OrderNumber="39"/>
+            <ItemRef ItemOID="IT.ADAE.SAFFL" Mandatory="No" OrderNumber="40"/>
+            <ItemRef ItemOID="IT.ADAE.ASTDTF" Mandatory="No" OrderNumber="41"
+                     MethodOID="MT.MT.ADAE.ASTDTF"/>
+            <ItemRef ItemOID="IT.ADAE.ASTDT" Mandatory="Yes" OrderNumber="42"
+                     MethodOID="MT.MT.ADAE.ASTDT"/>
+            <ItemRef ItemOID="IT.ADAE.AENDT" Mandatory="Yes" OrderNumber="43"
+                     MethodOID="MT.MT.ADAE.AENDT"/>
+            <ItemRef ItemOID="IT.ADAE.ASTDY" Mandatory="Yes" OrderNumber="44"
+                     MethodOID="MT.MT.ADAE.ASTDY"/>
+            <ItemRef ItemOID="IT.ADAE.AENDY" Mandatory="Yes" OrderNumber="45"
+                     MethodOID="MT.MT.ADAE.AENDY"/>
+            <ItemRef ItemOID="IT.ADAE.TRTEMFL" Mandatory="Yes" OrderNumber="46"
+                     MethodOID="MT.MT.ADAE.TRTEMFL"/>
+            <def:Class Name="OCCURRENCE DATA STRUCTURE"/>
+            <def:leaf ID="LF.ADAE" xlink:href="adae.xpt">
+               <def:title>adae.xpt</def:title>
+            </def:leaf>
+         </ItemGroupDef>
+         <ItemDef OID="IT.ADSL.STUDYID" Name="STUDYID" DataType="text" Length="12"
+                  SASFieldName="STUDYID">
+            <Description>
+               <TranslatedText>Study Identifier</TranslatedText>
+            </Description>
+            <def:Origin Type="Predecessor">
+               <Description>
+                  <TranslatedText>DM.STUDYID</TranslatedText>
+               </Description>
+            </def:Origin>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.USUBJID" Name="USUBJID" DataType="text" Length="11"
+                  SASFieldName="USUBJID">
+            <Description>
+               <TranslatedText>Unique Subject Identifier</TranslatedText>
+            </Description>
+            <def:Origin Type="Predecessor">
+               <Description>
+                  <TranslatedText>DM.USUBJID</TranslatedText>
+               </Description>
+            </def:Origin>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.SUBJID" Name="SUBJID" DataType="text" Length="4"
+                  SASFieldName="SUBJID">
+            <Description>
+               <TranslatedText>Subject Identifier for the Study</TranslatedText>
+            </Description>
+            <def:Origin Type="Predecessor">
+               <Description>
+                  <TranslatedText>DM.SUBJID</TranslatedText>
+               </Description>
+            </def:Origin>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.SITEID" Name="SITEID" DataType="text" Length="3"
+                  SASFieldName="SITEID">
+            <Description>
+               <TranslatedText>Study Site Identifier</TranslatedText>
+            </Description>
+            <def:Origin Type="Predecessor">
+               <Description>
+                  <TranslatedText>DM.SITEID</TranslatedText>
+               </Description>
+            </def:Origin>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.AGE" Name="AGE" DataType="integer" Length="8" SASFieldName="AGE">
+            <Description>
+               <TranslatedText>Age</TranslatedText>
+            </Description>
+            <def:Origin Type="Predecessor">
+               <Description>
+                  <TranslatedText>DM.AGE</TranslatedText>
+               </Description>
+            </def:Origin>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.AGEU" Name="AGEU" DataType="text" Length="6" SASFieldName="AGEU">
+            <Description>
+               <TranslatedText>Age Units</TranslatedText>
+            </Description>
+            <def:Origin Type="Predecessor">
+               <Description>
+                  <TranslatedText>DM.AGEU</TranslatedText>
+               </Description>
+            </def:Origin>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.AGEGR1" Name="AGEGR1" DataType="text" Length="5"
+                  SASFieldName="AGEGR1">
+            <Description>
+               <TranslatedText>Pooled Age Group 1</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.AGEGR1"/>
+            <def:Origin Type="Derived" Source="Sponsor"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.AGEGR1N" Name="AGEGR1N" DataType="integer" Length="8"
+                  SASFieldName="AGEGR1N">
+            <Description>
+               <TranslatedText>Pooled Age Group 1 (N)</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.AGEGR1N"/>
+            <def:Origin Type="Derived" Source="Sponsor"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.SEX" Name="SEX" DataType="text" Length="1" SASFieldName="SEX">
+            <Description>
+               <TranslatedText>Sex</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.SEX"/>
+            <def:Origin Type="Predecessor">
+               <Description>
+                  <TranslatedText>DM.SEX</TranslatedText>
+               </Description>
+            </def:Origin>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.RACE" Name="RACE" DataType="text" Length="78" SASFieldName="RACE">
+            <Description>
+               <TranslatedText>Race</TranslatedText>
+            </Description>
+            <def:Origin Type="Predecessor">
+               <Description>
+                  <TranslatedText>DM.RACE</TranslatedText>
+               </Description>
+            </def:Origin>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.ETHNIC" Name="ETHNIC" DataType="text" Length="25"
+                  SASFieldName="ETHNIC">
+            <Description>
+               <TranslatedText>Ethnicity</TranslatedText>
+            </Description>
+            <def:Origin Type="Predecessor">
+               <Description>
+                  <TranslatedText>DM.ETHNIC</TranslatedText>
+               </Description>
+            </def:Origin>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.ARM" Name="ARM" DataType="text" Length="20" SASFieldName="ARM">
+            <Description>
+               <TranslatedText>Description of Planned Arm</TranslatedText>
+            </Description>
+            <def:Origin Type="Predecessor">
+               <Description>
+                  <TranslatedText>DM.ARM</TranslatedText>
+               </Description>
+            </def:Origin>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.ACTARM" Name="ACTARM" DataType="text" Length="20"
+                  SASFieldName="ACTARM">
+            <Description>
+               <TranslatedText>Description of Actual Arm</TranslatedText>
+            </Description>
+            <def:Origin Type="Predecessor">
+               <Description>
+                  <TranslatedText>DM.ACTARM</TranslatedText>
+               </Description>
+            </def:Origin>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.TRT01P" Name="TRT01P" DataType="text" Length="40"
+                  SASFieldName="TRT01P">
+            <Description>
+               <TranslatedText>Planned Treatment for Period 01</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.TRT"/>
+            <def:Origin Type="Predecessor">
+               <Description>
+                  <TranslatedText>DM.ARM</TranslatedText>
+               </Description>
+            </def:Origin>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.TRT01PN" Name="TRT01PN" DataType="integer" Length="8"
+                  SASFieldName="TRT01PN">
+            <Description>
+               <TranslatedText>Planned Treatment for Period 01 (N)</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.TRTN"/>
+            <def:Origin Type="Derived" Source="Sponsor"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.TRT01A" Name="TRT01A" DataType="text" Length="40"
+                  SASFieldName="TRT01A">
+            <Description>
+               <TranslatedText>Actual Treatment for Period 01</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.TRT"/>
+            <def:Origin Type="Predecessor">
+               <Description>
+                  <TranslatedText>DM.ACTARM</TranslatedText>
+               </Description>
+            </def:Origin>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.TRT01AN" Name="TRT01AN" DataType="integer" Length="8"
+                  SASFieldName="TRT01AN">
+            <Description>
+               <TranslatedText>Actual Treatment for Period 01 (N)</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.TRTN"/>
+            <def:Origin Type="Derived" Source="Sponsor"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.TRTSDT" Name="TRTSDT" DataType="integer" Length="8"
+                  SASFieldName="TRTSDT"
+                  def:DisplayFormat="DATE9">
+            <Description>
+               <TranslatedText>Date of First Exposure to Treatment</TranslatedText>
+            </Description>
+            <def:Origin Type="Derived" Source="Sponsor"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.TRTEDT" Name="TRTEDT" DataType="integer" Length="8"
+                  SASFieldName="TRTEDT"
+                  def:DisplayFormat="DATE9">
+            <Description>
+               <TranslatedText>Date of Last Exposure to Treatment</TranslatedText>
+            </Description>
+            <def:Origin Type="Derived" Source="Sponsor"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.TRTDURD" Name="TRTDURD" DataType="integer" Length="8"
+                  SASFieldName="TRTDURD">
+            <Description>
+               <TranslatedText>Total Treatment Duration (Days)</TranslatedText>
+            </Description>
+            <def:Origin Type="Derived" Source="Sponsor"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.ITTFL" Name="ITTFL" DataType="text" Length="1"
+                  SASFieldName="ITTFL">
+            <Description>
+               <TranslatedText>Intent-To-Treat Population Flag</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.NY"/>
+            <def:Origin Type="Derived" Source="Sponsor"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.SAFFL" Name="SAFFL" DataType="text" Length="1"
+                  SASFieldName="SAFFL">
+            <Description>
+               <TranslatedText>Safety Population Flag</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.NY"/>
+            <def:Origin Type="Derived" Source="Sponsor"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.EOSSTT" Name="EOSSTT" DataType="text" Length="12"
+                  SASFieldName="EOSSTT">
+            <Description>
+               <TranslatedText>End of Study Status</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.EOSSTT"/>
+            <def:Origin Type="Derived" Source="Sponsor"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.DCSREAS" Name="DCSREAS" DataType="text" Length="40"
+                  SASFieldName="DCSREAS">
+            <Description>
+               <TranslatedText>Reason for Discontinuation from Study</TranslatedText>
+            </Description>
+            <def:Origin Type="Derived" Source="Sponsor"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADQSADAS.STUDYID" Name="STUDYID" DataType="text" Length="12"
+                  SASFieldName="STUDYID">
+            <Description>
+               <TranslatedText>Study Identifier</TranslatedText>
+            </Description>
+            <def:Origin Type="Predecessor">
+               <Description>
+                  <TranslatedText>ADSL.STUDYID</TranslatedText>
+               </Description>
+            </def:Origin>
+         </ItemDef>
+         <ItemDef OID="IT.ADQSADAS.USUBJID" Name="USUBJID" DataType="text" Length="11"
+                  SASFieldName="USUBJID">
+            <Description>
+               <TranslatedText>Unique Subject Identifier</TranslatedText>
+            </Description>
+            <def:Origin Type="Predecessor">
+               <Description>
+                  <TranslatedText>ADSL.USUBJID</TranslatedText>
+               </Description>
+            </def:Origin>
+         </ItemDef>
+         <ItemDef OID="IT.ADQSADAS.TRTP" Name="TRTP" DataType="text" Length="40"
+                  SASFieldName="TRTP">
+            <Description>
+               <TranslatedText>Planned Treatment</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.TRT"/>
+            <def:Origin Type="Predecessor">
+               <Description>
+                  <TranslatedText>ADSL.TRT01P</TranslatedText>
+               </Description>
+            </def:Origin>
+         </ItemDef>
+         <ItemDef OID="IT.ADQSADAS.TRTPN" Name="TRTPN" DataType="integer" Length="8"
+                  SASFieldName="TRTPN">
+            <Description>
+               <TranslatedText>Planned Treatment (N)</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.TRTN"/>
+            <def:Origin Type="Predecessor">
+               <Description>
+                  <TranslatedText>ADSL.TRT01PN</TranslatedText>
+               </Description>
+            </def:Origin>
+         </ItemDef>
+         <ItemDef OID="IT.ADQSADAS.ITTFL" Name="ITTFL" DataType="text" Length="1"
+                  SASFieldName="ITTFL">
+            <Description>
+               <TranslatedText>Intent-To-Treat Population Flag</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.NY"/>
+            <def:Origin Type="Predecessor">
+               <Description>
+                  <TranslatedText>ADSL.ITTFL</TranslatedText>
+               </Description>
+            </def:Origin>
+         </ItemDef>
+         <ItemDef OID="IT.ADQSADAS.EFFFL" Name="EFFFL" DataType="text" Length="1"
+                  SASFieldName="EFFFL">
+            <Description>
+               <TranslatedText>Efficacy Population Flag</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.NY"/>
+            <def:Origin Type="Derived" Source="Sponsor"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADQSADAS.PARAMCD" Name="PARAMCD" DataType="text" Length="8"
+                  SASFieldName="PARAMCD">
+            <Description>
+               <TranslatedText>Parameter Code</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.PARAMCD"/>
+            <def:Origin Type="Assigned" Source="Sponsor"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADQSADAS.PARAM" Name="PARAM" DataType="text" Length="40"
+                  SASFieldName="PARAM">
+            <Description>
+               <TranslatedText>Parameter</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.PARAM"/>
+            <def:Origin Type="Assigned" Source="Sponsor"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADQSADAS.AVISIT" Name="AVISIT" DataType="text" Length="8"
+                  SASFieldName="AVISIT">
+            <Description>
+               <TranslatedText>Analysis Visit</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.AVISIT"/>
+            <def:Origin Type="Derived" Source="Sponsor"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADQSADAS.AVISITN" Name="AVISITN" DataType="integer" Length="8"
+                  SASFieldName="AVISITN">
+            <Description>
+               <TranslatedText>Analysis Visit (N)</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.AVISITN"/>
+            <def:Origin Type="Derived" Source="Sponsor"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADQSADAS.ADT" Name="ADT" DataType="integer" Length="8"
+                  SASFieldName="ADT"
+                  def:DisplayFormat="DATE9">
+            <Description>
+               <TranslatedText>Analysis Date</TranslatedText>
+            </Description>
+            <def:Origin Type="Derived" Source="Sponsor"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADQSADAS.ADY" Name="ADY" DataType="integer" Length="8"
+                  SASFieldName="ADY">
+            <Description>
+               <TranslatedText>Analysis Relative Day</TranslatedText>
+            </Description>
+            <def:Origin Type="Derived" Source="Sponsor"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADQSADAS.AVAL" Name="AVAL" DataType="float" Length="10"
+                  SignificantDigits="8"
+                  SASFieldName="AVAL">
+            <Description>
+               <TranslatedText>Analysis Value</TranslatedText>
+            </Description>
+            <def:Origin Type="Derived" Source="Sponsor"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADQSADAS.BASE" Name="BASE" DataType="float" Length="10"
+                  SignificantDigits="8"
+                  SASFieldName="BASE">
+            <Description>
+               <TranslatedText>Baseline Value</TranslatedText>
+            </Description>
+            <def:Origin Type="Derived" Source="Sponsor"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADQSADAS.CHG" Name="CHG" DataType="float" Length="11"
+                  SignificantDigits="8"
+                  SASFieldName="CHG">
+            <Description>
+               <TranslatedText>Change from Baseline</TranslatedText>
+            </Description>
+            <def:Origin Type="Derived" Source="Sponsor"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADQSADAS.ABLFL" Name="ABLFL" DataType="text" Length="1"
+                  SASFieldName="ABLFL">
+            <Description>
+               <TranslatedText>Baseline Record Flag</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.NY"/>
+            <def:Origin Type="Derived" Source="Sponsor"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADQSADAS.ANL01FL" Name="ANL01FL" DataType="text" Length="1"
+                  SASFieldName="ANL01FL">
+            <Description>
+               <TranslatedText>Analysis Flag 01</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.NY"/>
+            <def:Origin Type="Derived" Source="Sponsor"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADQSADAS.DTYPE" Name="DTYPE" DataType="text" Length="4"
+                  SASFieldName="DTYPE">
+            <Description>
+               <TranslatedText>Derivation Type</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.DTYPE"/>
+            <def:Origin Type="Derived" Source="Sponsor"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADQSADAS.AWTARGET" Name="AWTARGET" DataType="integer" Length="8"
+                  SASFieldName="AWTARGET">
+            <Description>
+               <TranslatedText>Analysis Window Target Day</TranslatedText>
+            </Description>
+            <def:Origin Type="Derived" Source="Sponsor"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.STUDYID" Name="STUDYID" DataType="text" Length="12"
+                  SASFieldName="STUDYID">
+            <Description>
+               <TranslatedText>Study Identifier</TranslatedText>
+            </Description>
+            <def:Origin Type="Predecessor">
+               <Description>
+                  <TranslatedText>AE.STUDYID</TranslatedText>
+               </Description>
+            </def:Origin>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.DOMAIN" Name="DOMAIN" DataType="text" Length="2"
+                  SASFieldName="DOMAIN">
+            <Description>
+               <TranslatedText>Domain Abbreviation</TranslatedText>
+            </Description>
+            <def:Origin Type="Predecessor">
+               <Description>
+                  <TranslatedText>AE.DOMAIN</TranslatedText>
+               </Description>
+            </def:Origin>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.USUBJID" Name="USUBJID" DataType="text" Length="11"
+                  SASFieldName="USUBJID">
+            <Description>
+               <TranslatedText>Unique Subject Identifier</TranslatedText>
+            </Description>
+            <def:Origin Type="Predecessor">
+               <Description>
+                  <TranslatedText>AE.USUBJID</TranslatedText>
+               </Description>
+            </def:Origin>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.AESEQ" Name="AESEQ" DataType="integer" Length="8"
+                  SASFieldName="AESEQ">
+            <Description>
+               <TranslatedText>Sequence Number</TranslatedText>
+            </Description>
+            <def:Origin Type="Predecessor">
+               <Description>
+                  <TranslatedText>AE.AESEQ</TranslatedText>
+               </Description>
+            </def:Origin>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.AESPID" Name="AESPID" DataType="text" Length="3"
+                  SASFieldName="AESPID">
+            <Description>
+               <TranslatedText>Sponsor-Defined Identifier</TranslatedText>
+            </Description>
+            <def:Origin Type="Predecessor">
+               <Description>
+                  <TranslatedText>AE.AESPID</TranslatedText>
+               </Description>
+            </def:Origin>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.AETERM" Name="AETERM" DataType="text" Length="200"
+                  SASFieldName="AETERM">
+            <Description>
+               <TranslatedText>Reported Term for the Adverse Event</TranslatedText>
+            </Description>
+            <def:Origin Type="Predecessor">
+               <Description>
+                  <TranslatedText>AE.AETERM</TranslatedText>
+               </Description>
+            </def:Origin>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.AELLT" Name="AELLT" DataType="text" Length="100"
+                  SASFieldName="AELLT">
+            <Description>
+               <TranslatedText>Lowest Level Term</TranslatedText>
+            </Description>
+            <def:Origin Type="Predecessor">
+               <Description>
+                  <TranslatedText>AE.AELLT</TranslatedText>
+               </Description>
+            </def:Origin>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.AELLTCD" Name="AELLTCD" DataType="integer" Length="8"
+                  SASFieldName="AELLTCD">
+            <Description>
+               <TranslatedText>Lowest Level Term Code</TranslatedText>
+            </Description>
+            <def:Origin Type="Predecessor">
+               <Description>
+                  <TranslatedText>AE.AELLTCD</TranslatedText>
+               </Description>
+            </def:Origin>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.AEDECOD" Name="AEDECOD" DataType="text" Length="200"
+                  SASFieldName="AEDECOD">
+            <Description>
+               <TranslatedText>Dictionary-Derived Term</TranslatedText>
+            </Description>
+            <def:Origin Type="Predecessor">
+               <Description>
+                  <TranslatedText>AE.AEDECOD</TranslatedText>
+               </Description>
+            </def:Origin>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.AEPTCD" Name="AEPTCD" DataType="integer" Length="8"
+                  SASFieldName="AEPTCD">
+            <Description>
+               <TranslatedText>Preferred Term Code</TranslatedText>
+            </Description>
+            <def:Origin Type="Predecessor">
+               <Description>
+                  <TranslatedText>AE.AEPTCD</TranslatedText>
+               </Description>
+            </def:Origin>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.AEHLT" Name="AEHLT" DataType="text" Length="100"
+                  SASFieldName="AEHLT">
+            <Description>
+               <TranslatedText>High Level Term</TranslatedText>
+            </Description>
+            <def:Origin Type="Predecessor">
+               <Description>
+                  <TranslatedText>AE.AEHLT</TranslatedText>
+               </Description>
+            </def:Origin>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.AEHLTCD" Name="AEHLTCD" DataType="integer" Length="8"
+                  SASFieldName="AEHLTCD">
+            <Description>
+               <TranslatedText>High Level Term Code</TranslatedText>
+            </Description>
+            <def:Origin Type="Predecessor">
+               <Description>
+                  <TranslatedText>AE.AEHLTCD</TranslatedText>
+               </Description>
+            </def:Origin>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.AEHLGT" Name="AEHLGT" DataType="text" Length="100"
+                  SASFieldName="AEHLGT">
+            <Description>
+               <TranslatedText>High Level Group Term</TranslatedText>
+            </Description>
+            <def:Origin Type="Predecessor">
+               <Description>
+                  <TranslatedText>AE.AEHLGT</TranslatedText>
+               </Description>
+            </def:Origin>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.AEHLGTCD" Name="AEHLGTCD" DataType="integer" Length="8"
+                  SASFieldName="AEHLGTCD">
+            <Description>
+               <TranslatedText>High Level Group Term Code</TranslatedText>
+            </Description>
+            <def:Origin Type="Predecessor">
+               <Description>
+                  <TranslatedText>AE.AEHLGTCD</TranslatedText>
+               </Description>
+            </def:Origin>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.AEBODSYS" Name="AEBODSYS" DataType="text" Length="67"
+                  SASFieldName="AEBODSYS">
+            <Description>
+               <TranslatedText>Body System or Organ Class</TranslatedText>
+            </Description>
+            <def:Origin Type="Predecessor">
+               <Description>
+                  <TranslatedText>AE.AEBODSYS</TranslatedText>
+               </Description>
+            </def:Origin>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.AEBDSYCD" Name="AEBDSYCD" DataType="integer" Length="8"
+                  SASFieldName="AEBDSYCD">
+            <Description>
+               <TranslatedText>Body System or Organ Class Code</TranslatedText>
+            </Description>
+            <def:Origin Type="Predecessor">
+               <Description>
+                  <TranslatedText>AE.AEBDSYCD</TranslatedText>
+               </Description>
+            </def:Origin>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.AESOC" Name="AESOC" DataType="text" Length="100"
+                  SASFieldName="AESOC">
+            <Description>
+               <TranslatedText>Primary System Organ Class</TranslatedText>
+            </Description>
+            <def:Origin Type="Predecessor">
+               <Description>
+                  <TranslatedText>AE.AESOC</TranslatedText>
+               </Description>
+            </def:Origin>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.AESOCCD" Name="AESOCCD" DataType="integer" Length="8"
+                  SASFieldName="AESOCCD">
+            <Description>
+               <TranslatedText>Primary System Organ Class Code</TranslatedText>
+            </Description>
+            <def:Origin Type="Predecessor">
+               <Description>
+                  <TranslatedText>AE.AESOCCD</TranslatedText>
+               </Description>
+            </def:Origin>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.AESEV" Name="AESEV" DataType="text" Length="8"
+                  SASFieldName="AESEV">
+            <Description>
+               <TranslatedText>Severity/Intensity</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.AESEV"/>
+            <def:Origin Type="Predecessor">
+               <Description>
+                  <TranslatedText>AE.AESEV</TranslatedText>
+               </Description>
+            </def:Origin>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.AESER" Name="AESER" DataType="text" Length="1"
+                  SASFieldName="AESER">
+            <Description>
+               <TranslatedText>Serious Event</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.NY"/>
+            <def:Origin Type="Predecessor">
+               <Description>
+                  <TranslatedText>AE.AESER</TranslatedText>
+               </Description>
+            </def:Origin>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.AEACN" Name="AEACN" DataType="text" Length="30"
+                  SASFieldName="AEACN">
+            <Description>
+               <TranslatedText>Action Taken with Study Treatment</TranslatedText>
+            </Description>
+            <def:Origin Type="Predecessor">
+               <Description>
+                  <TranslatedText>AE.AEACN</TranslatedText>
+               </Description>
+            </def:Origin>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.AEREL" Name="AEREL" DataType="text" Length="8"
+                  SASFieldName="AEREL">
+            <Description>
+               <TranslatedText>Causality</TranslatedText>
+            </Description>
+            <def:Origin Type="Predecessor">
+               <Description>
+                  <TranslatedText>AE.AEREL</TranslatedText>
+               </Description>
+            </def:Origin>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.AEOUT" Name="AEOUT" DataType="text" Length="200"
+                  SASFieldName="AEOUT">
+            <Description>
+               <TranslatedText>Outcome of Adverse Event</TranslatedText>
+            </Description>
+            <def:Origin Type="Predecessor">
+               <Description>
+                  <TranslatedText>AE.AEOUT</TranslatedText>
+               </Description>
+            </def:Origin>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.AESCAN" Name="AESCAN" DataType="text" Length="1"
+                  SASFieldName="AESCAN">
+            <Description>
+               <TranslatedText>Involves Cancer</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.NY"/>
+            <def:Origin Type="Predecessor">
+               <Description>
+                  <TranslatedText>AE.AESCAN</TranslatedText>
+               </Description>
+            </def:Origin>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.AESCONG" Name="AESCONG" DataType="text" Length="1"
+                  SASFieldName="AESCONG">
+            <Description>
+               <TranslatedText>Congenital Anomaly or Birth Defect</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.NY"/>
+            <def:Origin Type="Predecessor">
+               <Description>
+                  <TranslatedText>AE.AESCONG</TranslatedText>
+               </Description>
+            </def:Origin>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.AESDISAB" Name="AESDISAB" DataType="text" Length="1"
+                  SASFieldName="AESDISAB">
+            <Description>
+               <TranslatedText>Persist or Signif Disability/Incapacity</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.NY"/>
+            <def:Origin Type="Predecessor">
+               <Description>
+                  <TranslatedText>AE.AESDISAB</TranslatedText>
+               </Description>
+            </def:Origin>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.AESDTH" Name="AESDTH" DataType="text" Length="1"
+                  SASFieldName="AESDTH">
+            <Description>
+               <TranslatedText>Results in Death</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.NY"/>
+            <def:Origin Type="Predecessor">
+               <Description>
+                  <TranslatedText>AE.AESDTH</TranslatedText>
+               </Description>
+            </def:Origin>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.AESHOSP" Name="AESHOSP" DataType="text" Length="1"
+                  SASFieldName="AESHOSP">
+            <Description>
+               <TranslatedText>Requires or Prolongs Hospitalization</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.NY"/>
+            <def:Origin Type="Predecessor">
+               <Description>
+                  <TranslatedText>AE.AESHOSP</TranslatedText>
+               </Description>
+            </def:Origin>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.AESLIFE" Name="AESLIFE" DataType="text" Length="1"
+                  SASFieldName="AESLIFE">
+            <Description>
+               <TranslatedText>Is Life Threatening</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.NY"/>
+            <def:Origin Type="Predecessor">
+               <Description>
+                  <TranslatedText>AE.AESLIFE</TranslatedText>
+               </Description>
+            </def:Origin>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.AESOD" Name="AESOD" DataType="text" Length="1"
+                  SASFieldName="AESOD">
+            <Description>
+               <TranslatedText>Occurred with Overdose</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.NY"/>
+            <def:Origin Type="Predecessor">
+               <Description>
+                  <TranslatedText>AE.AESOD</TranslatedText>
+               </Description>
+            </def:Origin>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.AEDTC" Name="AEDTC" DataType="datetime" SASFieldName="AEDTC">
+            <Description>
+               <TranslatedText>Date/Time of Collection</TranslatedText>
+            </Description>
+            <def:Origin Type="Predecessor">
+               <Description>
+                  <TranslatedText>AE.AEDTC</TranslatedText>
+               </Description>
+            </def:Origin>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.AESTDTC" Name="AESTDTC" DataType="datetime" SASFieldName="AESTDTC">
+            <Description>
+               <TranslatedText>Start Date/Time of Adverse Event</TranslatedText>
+            </Description>
+            <def:Origin Type="Predecessor">
+               <Description>
+                  <TranslatedText>AE.AESTDTC</TranslatedText>
+               </Description>
+            </def:Origin>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.AEENDTC" Name="AEENDTC" DataType="datetime" SASFieldName="AEENDTC">
+            <Description>
+               <TranslatedText>End Date/Time of Adverse Event</TranslatedText>
+            </Description>
+            <def:Origin Type="Predecessor">
+               <Description>
+                  <TranslatedText>AE.AEENDTC</TranslatedText>
+               </Description>
+            </def:Origin>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.AESTDY" Name="AESTDY" DataType="integer" Length="8"
+                  SASFieldName="AESTDY">
+            <Description>
+               <TranslatedText>Study Day of Start of Adverse Event</TranslatedText>
+            </Description>
+            <def:Origin Type="Predecessor">
+               <Description>
+                  <TranslatedText>AE.AESTDY</TranslatedText>
+               </Description>
+            </def:Origin>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.AEENDY" Name="AEENDY" DataType="integer" Length="8"
+                  SASFieldName="AEENDY">
+            <Description>
+               <TranslatedText>Study Day of End of Adverse Event</TranslatedText>
+            </Description>
+            <def:Origin Type="Predecessor">
+               <Description>
+                  <TranslatedText>AE.AEENDY</TranslatedText>
+               </Description>
+            </def:Origin>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.TRTA" Name="TRTA" DataType="text" Length="40" SASFieldName="TRTA">
+            <Description>
+               <TranslatedText>Actual Treatment for Period 01</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.TRT"/>
+            <def:Origin Type="Predecessor">
+               <Description>
+                  <TranslatedText>ADSL.TRT01A</TranslatedText>
+               </Description>
+            </def:Origin>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.TRTAN" Name="TRTAN" DataType="integer" Length="8"
+                  SASFieldName="TRTAN">
+            <Description>
+               <TranslatedText>Actual Treatment for Period 01 (N)</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.TRTN"/>
+            <def:Origin Type="Predecessor">
+               <Description>
+                  <TranslatedText>ADSL.TRT01AN</TranslatedText>
+               </Description>
+            </def:Origin>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.TRTSDT" Name="TRTSDT" DataType="integer" Length="8"
+                  SASFieldName="TRTSDT"
+                  def:DisplayFormat="DATE9">
+            <Description>
+               <TranslatedText>Date of First Exposure to Treatment</TranslatedText>
+            </Description>
+            <def:Origin Type="Predecessor">
+               <Description>
+                  <TranslatedText>ADSL.TRTSDT</TranslatedText>
+               </Description>
+            </def:Origin>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.TRTEDT" Name="TRTEDT" DataType="integer" Length="8"
+                  SASFieldName="TRTEDT"
+                  def:DisplayFormat="DATE9">
+            <Description>
+               <TranslatedText>Date of Last Exposure to Treatment</TranslatedText>
+            </Description>
+            <def:Origin Type="Predecessor">
+               <Description>
+                  <TranslatedText>ADSL.TRTEDT</TranslatedText>
+               </Description>
+            </def:Origin>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.SAFFL" Name="SAFFL" DataType="text" Length="1"
+                  SASFieldName="SAFFL">
+            <Description>
+               <TranslatedText>Safety Population Flag</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.NY"/>
+            <def:Origin Type="Predecessor">
+               <Description>
+                  <TranslatedText>ADSL.SAFFL</TranslatedText>
+               </Description>
+            </def:Origin>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.ASTDTF" Name="ASTDTF" DataType="text" Length="1"
+                  SASFieldName="ASTDTF">
+            <Description>
+               <TranslatedText>Analysis Start Date Imputation Flag</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.DTF"/>
+            <def:Origin Type="Derived" Source="Sponsor"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.ASTDT" Name="ASTDT" DataType="integer" Length="8"
+                  SASFieldName="ASTDT"
+                  def:DisplayFormat="DATE9">
+            <Description>
+               <TranslatedText>Analysis Start Date</TranslatedText>
+            </Description>
+            <def:Origin Type="Derived" Source="Sponsor"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.AENDT" Name="AENDT" DataType="integer" Length="8"
+                  SASFieldName="AENDT"
+                  def:DisplayFormat="DATE9">
+            <Description>
+               <TranslatedText>Analysis End Date</TranslatedText>
+            </Description>
+            <def:Origin Type="Derived" Source="Sponsor"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.ASTDY" Name="ASTDY" DataType="integer" Length="8"
+                  SASFieldName="ASTDY">
+            <Description>
+               <TranslatedText>Analysis Start Relative Day</TranslatedText>
+            </Description>
+            <def:Origin Type="Derived" Source="Sponsor"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.AENDY" Name="AENDY" DataType="integer" Length="8"
+                  SASFieldName="AENDY">
+            <Description>
+               <TranslatedText>Analysis End Relative Day</TranslatedText>
+            </Description>
+            <def:Origin Type="Derived" Source="Sponsor"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.TRTEMFL" Name="TRTEMFL" DataType="text" Length="1"
+                  SASFieldName="TRTEMFL">
+            <Description>
+               <TranslatedText>Treatment Emergent Analysis Flag</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.NY"/>
+            <def:Origin Type="Derived" Source="Sponsor"/>
+         </ItemDef>
+         <CodeList OID="CL.AESEV" Name="Severity/Intensity Scale for Adverse Event"
+                   DataType="text"
+                   def:IsNonStandard="Yes">
+            <EnumeratedItem CodedValue="MILD" OrderNumber="1">
+               <Alias Name="C41338" Context="nci:ExtCodeID"/>
+            </EnumeratedItem>
+            <EnumeratedItem CodedValue="MODERATE" OrderNumber="2">
+               <Alias Name="C41339" Context="nci:ExtCodeID"/>
+            </EnumeratedItem>
+            <EnumeratedItem CodedValue="SEVERE" OrderNumber="3">
+               <Alias Name="C41340" Context="nci:ExtCodeID"/>
+            </EnumeratedItem>
+            <Alias Name="C66769" Context="nci:ExtCodeID"/>
+         </CodeList>
+         <CodeList OID="CL.AGEGR1" Name="Pooled Age Group 1" DataType="text"
+                   def:IsNonStandard="Yes">
+            <EnumeratedItem CodedValue="&lt;65" OrderNumber="1"/>
+            <EnumeratedItem CodedValue="65-80" OrderNumber="2"/>
+            <EnumeratedItem CodedValue="&gt;80" OrderNumber="3"/>
+         </CodeList>
+         <CodeList OID="CL.AGEGR1N" Name="Pooled Age Group 1 (N)" DataType="integer"
+                   def:IsNonStandard="Yes">
+            <CodeListItem CodedValue="1" OrderNumber="1">
+               <Decode>
+                  <TranslatedText>&lt;65</TranslatedText>
+               </Decode>
+            </CodeListItem>
+            <CodeListItem CodedValue="2" OrderNumber="2">
+               <Decode>
+                  <TranslatedText>65-80</TranslatedText>
+               </Decode>
+            </CodeListItem>
+            <CodeListItem CodedValue="3" OrderNumber="3">
+               <Decode>
+                  <TranslatedText>&gt;80</TranslatedText>
+               </Decode>
+            </CodeListItem>
+         </CodeList>
+         <CodeList OID="CL.AVISIT" Name="Analysis Visit" DataType="text" def:IsNonStandard="Yes">
+            <EnumeratedItem CodedValue="Baseline" OrderNumber="1"/>
+            <EnumeratedItem CodedValue="Week 8" OrderNumber="2"/>
+            <EnumeratedItem CodedValue="Week 16" OrderNumber="3"/>
+            <EnumeratedItem CodedValue="Week 24" OrderNumber="4"/>
+         </CodeList>
+         <CodeList OID="CL.AVISITN" Name="Analysis Visit (N)" DataType="integer"
+                   def:IsNonStandard="Yes">
+            <CodeListItem CodedValue="0" OrderNumber="1">
+               <Decode>
+                  <TranslatedText>Baseline</TranslatedText>
+               </Decode>
+            </CodeListItem>
+            <CodeListItem CodedValue="8" OrderNumber="2">
+               <Decode>
+                  <TranslatedText>Week 8</TranslatedText>
+               </Decode>
+            </CodeListItem>
+            <CodeListItem CodedValue="16" OrderNumber="3">
+               <Decode>
+                  <TranslatedText>Week 16</TranslatedText>
+               </Decode>
+            </CodeListItem>
+            <CodeListItem CodedValue="24" OrderNumber="4">
+               <Decode>
+                  <TranslatedText>Week 24</TranslatedText>
+               </Decode>
+            </CodeListItem>
+         </CodeList>
+         <CodeList OID="CL.DTF" Name="Date Imputation Flag" DataType="text"
+                   def:IsNonStandard="Yes">
+            <CodeListItem CodedValue="D" OrderNumber="1">
+               <Decode>
+                  <TranslatedText>Day imputed</TranslatedText>
+               </Decode>
+            </CodeListItem>
+            <CodeListItem CodedValue="M" OrderNumber="2">
+               <Decode>
+                  <TranslatedText>Month and day imputed</TranslatedText>
+               </Decode>
+            </CodeListItem>
+         </CodeList>
+         <CodeList OID="CL.DTYPE" Name="Derivation Type" DataType="text" def:IsNonStandard="Yes">
+            <CodeListItem CodedValue="LOCF" OrderNumber="1">
+               <Decode>
+                  <TranslatedText>Last Observation Carried Forward</TranslatedText>
+               </Decode>
+            </CodeListItem>
+         </CodeList>
+         <CodeList OID="CL.EOSSTT" Name="End of Study Status" DataType="text"
+                   def:IsNonStandard="Yes">
+            <EnumeratedItem CodedValue="COMPLETED" OrderNumber="1"/>
+            <EnumeratedItem CodedValue="DISCONTINUED" OrderNumber="2"/>
+         </CodeList>
+         <CodeList OID="CL.NY" Name="No Yes Response" DataType="text" def:IsNonStandard="Yes">
+            <CodeListItem CodedValue="N" OrderNumber="1">
+               <Decode>
+                  <TranslatedText>No</TranslatedText>
+               </Decode>
+               <Alias Name="C49487" Context="nci:ExtCodeID"/>
+            </CodeListItem>
+            <CodeListItem CodedValue="Y" OrderNumber="2">
+               <Decode>
+                  <TranslatedText>Yes</TranslatedText>
+               </Decode>
+               <Alias Name="C49488" Context="nci:ExtCodeID"/>
+            </CodeListItem>
+            <Alias Name="C66742" Context="nci:ExtCodeID"/>
+         </CodeList>
+         <CodeList OID="CL.PARAM" Name="Parameter" DataType="text" def:IsNonStandard="Yes">
+            <EnumeratedItem CodedValue="ADAS-Cog(11) Total Score" OrderNumber="1"/>
+         </CodeList>
+         <CodeList OID="CL.PARAMCD" Name="Parameter Code" DataType="text" def:IsNonStandard="Yes">
+            <EnumeratedItem CodedValue="ACTOT" OrderNumber="1"/>
+         </CodeList>
+         <CodeList OID="CL.SEX" Name="Sex" DataType="text" def:IsNonStandard="Yes">
+            <CodeListItem CodedValue="F" OrderNumber="1">
+               <Decode>
+                  <TranslatedText>Female</TranslatedText>
+               </Decode>
+               <Alias Name="C16576" Context="nci:ExtCodeID"/>
+            </CodeListItem>
+            <CodeListItem CodedValue="M" OrderNumber="2">
+               <Decode>
+                  <TranslatedText>Male</TranslatedText>
+               </Decode>
+               <Alias Name="C20197" Context="nci:ExtCodeID"/>
+            </CodeListItem>
+            <Alias Name="C66731" Context="nci:ExtCodeID"/>
+         </CodeList>
+         <CodeList OID="CL.TRT" Name="Treatment" DataType="text" def:IsNonStandard="Yes">
+            <EnumeratedItem CodedValue="Placebo" OrderNumber="1"/>
+            <EnumeratedItem CodedValue="Xanomeline Low Dose" OrderNumber="2"/>
+            <EnumeratedItem CodedValue="Xanomeline High Dose" OrderNumber="3"/>
+         </CodeList>
+         <CodeList OID="CL.TRTN" Name="Treatment (N)" DataType="integer" def:IsNonStandard="Yes">
+            <CodeListItem CodedValue="0" OrderNumber="1">
+               <Decode>
+                  <TranslatedText>Placebo</TranslatedText>
+               </Decode>
+            </CodeListItem>
+            <CodeListItem CodedValue="54" OrderNumber="2">
+               <Decode>
+                  <TranslatedText>Xanomeline Low Dose</TranslatedText>
+               </Decode>
+            </CodeListItem>
+            <CodeListItem CodedValue="81" OrderNumber="3">
+               <Decode>
+                  <TranslatedText>Xanomeline High Dose</TranslatedText>
+               </Decode>
+            </CodeListItem>
+         </CodeList>
+         <MethodDef OID="MT.MT.ADSL.AGEGR1" Name="Algorithm to derive AGEGR1 and AGEGR1N"
+                    Type="Computation">
+            <Description>
+               <TranslatedText>AGEGR1 = '&lt;65' if AGE &lt; 65; '65-80' if 65 &lt;= AGE &lt;= 80; '&gt;80' if AGE &gt; 80. AGEGR1N = 1, 2, 3 for the three groups.</TranslatedText>
+            </Description>
+         </MethodDef>
+         <MethodDef OID="MT.MT.ADSL.TRT01PN" Name="Algorithm to derive TRT01PN" Type="Computation">
+            <Description>
+               <TranslatedText>From ARM: Placebo = 0; Xanomeline Low Dose = 54; Xanomeline High Dose = 81.</TranslatedText>
+            </Description>
+         </MethodDef>
+         <MethodDef OID="MT.MT.ADSL.TRT01AN" Name="Algorithm to derive TRT01AN" Type="Computation">
+            <Description>
+               <TranslatedText>From ACTARM: Placebo = 0; Xanomeline Low Dose = 54; Xanomeline High Dose = 81.</TranslatedText>
+            </Description>
+         </MethodDef>
+         <MethodDef OID="MT.MT.ADSL.TRTSDT" Name="Algorithm to derive TRTSDT" Type="Computation">
+            <Description>
+               <TranslatedText>Earliest EX.EXSTDTC per subject, converted to a SAS date.</TranslatedText>
+            </Description>
+         </MethodDef>
+         <MethodDef OID="MT.MT.ADSL.TRTEDT" Name="Algorithm to derive TRTEDT" Type="Computation">
+            <Description>
+               <TranslatedText>Latest EX.EXENDTC per subject, converted to a SAS date. Missing for the 2 subjects with no end date in EX.</TranslatedText>
+            </Description>
+         </MethodDef>
+         <MethodDef OID="MT.MT.ADSL.TRTDURD" Name="Algorithm to derive TRTDURD" Type="Computation">
+            <Description>
+               <TranslatedText>TRTEDT - TRTSDT + 1. Missing if either date is missing.</TranslatedText>
+            </Description>
+         </MethodDef>
+         <MethodDef OID="MT.MT.ADSL.ITTFL" Name="Algorithm to derive ITTFL" Type="Computation">
+            <Description>
+               <TranslatedText>Y if TRT01P is not missing (subject was randomized); otherwise N.</TranslatedText>
+            </Description>
+         </MethodDef>
+         <MethodDef OID="MT.MT.ADSL.SAFFL" Name="Algorithm to derive SAFFL" Type="Computation">
+            <Description>
+               <TranslatedText>Y if TRTSDT is not missing (at least one dose taken); otherwise N.</TranslatedText>
+            </Description>
+         </MethodDef>
+         <MethodDef OID="MT.MT.ADSL.EOSSTT" Name="Algorithm to derive EOSSTT" Type="Computation">
+            <Description>
+               <TranslatedText>From DS records with DSCAT = 'DISPOSITION EVENT': COMPLETED if DSDECOD = COMPLETED; DISCONTINUED if DSDECOD is any other non-missing value.</TranslatedText>
+            </Description>
+         </MethodDef>
+         <MethodDef OID="MT.MT.ADSL.DCSREAS" Name="Algorithm to derive DCSREAS" Type="Computation">
+            <Description>
+               <TranslatedText>DS.DSDECOD (DSCAT = 'DISPOSITION EVENT') for subjects with EOSSTT = DISCONTINUED; otherwise missing.</TranslatedText>
+            </Description>
+         </MethodDef>
+         <MethodDef OID="MT.MT.ADAE.ASTDT" Name="Algorithm to derive ASTDT" Type="Computation">
+            <Description>
+               <TranslatedText>Date part of AE.AESTDTC as a SAS date. Missing day is set to 01; missing month and day are set to 01-01 (see ASTDTF).</TranslatedText>
+            </Description>
+         </MethodDef>
+         <MethodDef OID="MT.MT.ADAE.ASTDTF" Name="Algorithm to derive ASTDTF" Type="Computation">
+            <Description>
+               <TranslatedText>D if the day was imputed; M if month and day were imputed; blank if AESTDTC was a complete date.</TranslatedText>
+            </Description>
+         </MethodDef>
+         <MethodDef OID="MT.MT.ADAE.AENDT" Name="Algorithm to derive AENDT" Type="Computation">
+            <Description>
+               <TranslatedText>AE.AEENDTC as a SAS date. Blank if the event is ongoing (no end date).</TranslatedText>
+            </Description>
+         </MethodDef>
+         <MethodDef OID="MT.MT.ADAE.ASTDY" Name="Algorithm to derive ASTDY" Type="Computation">
+            <Description>
+               <TranslatedText>ASTDT - TRTSDT + 1 if ASTDT &gt;= TRTSDT; otherwise ASTDT - TRTSDT (there is no day 0).</TranslatedText>
+            </Description>
+         </MethodDef>
+         <MethodDef OID="MT.MT.ADAE.AENDY" Name="Algorithm to derive AENDY" Type="Computation">
+            <Description>
+               <TranslatedText>AENDT - TRTSDT + 1 if AENDT &gt;= TRTSDT; otherwise AENDT - TRTSDT. Blank if AENDT is blank.</TranslatedText>
+            </Description>
+         </MethodDef>
+         <MethodDef OID="MT.MT.ADAE.TRTEMFL" Name="Algorithm to derive TRTEMFL" Type="Computation">
+            <Description>
+               <TranslatedText>Y if ASTDT and TRTSDT are not missing and ASTDT &gt;= TRTSDT; otherwise blank.</TranslatedText>
+            </Description>
+         </MethodDef>
+         <MethodDef OID="MT.MT.ADQSADAS.EFFFL" Name="Algorithm to derive EFFFL" Type="Computation">
+            <Description>
+               <TranslatedText>Y if the subject has a real baseline value and at least one real (not LOCF) post-baseline value; otherwise N.</TranslatedText>
+            </Description>
+         </MethodDef>
+         <MethodDef OID="MT.MT.ADQSADAS.AVISIT"
+                    Name="Algorithm to derive AVISIT, AVISITN and AWTARGET"
+                    Type="Computation">
+            <Description>
+               <TranslatedText>Visit window by ADY: ADY &lt;= 1 Baseline (AVISITN 0, AWTARGET 1); 2-84 Week 8 (8, 56); 85-140 Week 16 (16, 112); &gt;= 141 Week 24 (24, 168).</TranslatedText>
+            </Description>
+         </MethodDef>
+         <MethodDef OID="MT.MT.ADQSADAS.ADT" Name="Algorithm to derive ADT" Type="Computation">
+            <Description>
+               <TranslatedText>QS.QSDTC (QSTESTCD = ACTOT) as a SAS date. On a LOCF record, the ADT of the value carried forward.</TranslatedText>
+            </Description>
+         </MethodDef>
+         <MethodDef OID="MT.MT.ADQSADAS.ADY" Name="Algorithm to derive ADY" Type="Computation">
+            <Description>
+               <TranslatedText>ADT - ADSL.TRTSDT + 1 (first dose = day 1).</TranslatedText>
+            </Description>
+         </MethodDef>
+         <MethodDef OID="MT.MT.ADQSADAS.AVAL" Name="Algorithm to derive AVAL" Type="Computation">
+            <Description>
+               <TranslatedText>QS.QSSTRESN where QSTESTCD = ACTOT. If several records fall in one visit window, keep the one closest to AWTARGET (on a tie, the later date). A visit with no record is filled with the last earlier value (LOCF, DTYPE = LOCF).</TranslatedText>
+            </Description>
+         </MethodDef>
+         <MethodDef OID="MT.MT.ADQSADAS.BASE" Name="Algorithm to derive BASE" Type="Computation">
+            <Description>
+               <TranslatedText>AVAL of the subject's baseline record (AVISITN = 0), repeated on every record of that subject.</TranslatedText>
+            </Description>
+         </MethodDef>
+         <MethodDef OID="MT.MT.ADQSADAS.CHG" Name="Algorithm to derive CHG" Type="Computation">
+            <Description>
+               <TranslatedText>AVAL - BASE on post-baseline records; missing on the baseline record.</TranslatedText>
+            </Description>
+         </MethodDef>
+         <MethodDef OID="MT.MT.ADQSADAS.ABLFL" Name="Algorithm to derive ABLFL" Type="Computation">
+            <Description>
+               <TranslatedText>Y on the baseline record (AVISITN = 0); otherwise blank.</TranslatedText>
+            </Description>
+         </MethodDef>
+         <MethodDef OID="MT.MT.ADQSADAS.ANL01FL" Name="Algorithm to derive ANL01FL"
+                    Type="Computation">
+            <Description>
+               <TranslatedText>Y on every record (one analysis record per subject per visit).</TranslatedText>
+            </Description>
+         </MethodDef>
+         <MethodDef OID="MT.MT.ADQSADAS.DTYPE" Name="Algorithm to derive DTYPE" Type="Computation">
+            <Description>
+               <TranslatedText>LOCF if AVAL was carried forward from an earlier visit; blank for a real measurement.</TranslatedText>
+            </Description>
+         </MethodDef>
+         <def:CommentDef OID="COM.COM.ADAE">
+            <Description>
+               <TranslatedText>Partial start dates in AE.AESTDTC are imputed in ASTDT (missing day = 01; missing month and day = 01-01) and flagged in ASTDTF. See the ASTDT and ASTDTF methods.</TranslatedText>
+            </Description>
+            <def:DocumentRef leafID="LF.SPEC"/>
+         </def:CommentDef>
+         <def:CommentDef OID="COM.COM.ADQSADAS">
+            <Description>
+               <TranslatedText>Case-study dataset built from SDTM QS (QSTESTCD = ACTOT) and ADSL with own derivation rules. One record per subject per analysis visit (4 visits); visits without a value are filled by LOCF (DTYPE = LOCF). EFFFL is defined here as a real baseline value plus at least one real post-baseline value.</TranslatedText>
+            </Description>
+            <def:DocumentRef leafID="LF.SPEC"/>
+         </def:CommentDef>
+         <def:leaf ID="LF.SPEC" xlink:href="case6_adam_spec.xlsx">
+            <def:title>ADaM specification (simple version)</def:title>
+         </def:leaf>
+         <def:leaf ID="LF.SAP" xlink:href="case6_sap_simple.docx">
+            <def:title>Statistical analysis plan (simple version)</def:title>
+         </def:leaf>
+      </MetaDataVersion>
+   </Study>
+</ODM>
